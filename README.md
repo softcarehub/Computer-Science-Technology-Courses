@@ -1,3 +1,6 @@
+# HSE-ICT-Course
+- [ICT](https://drive.google.com/drive/folders/1baoPKAWiJZ6duFkVrgfZ3auyzBbK6CMA?usp=sharing)
+
 # Computer-Science-Technology-Courses
 - [Programming in C](https://docs.google.com/document/d/1vAzZflTY9IQRSINwBEQG9klQaKHCfKOKabuQd9aLo1c/edit?usp=sharing)
 - [Sensor & IOT System](https://docs.google.com/document/d/1LpWce2lOxK1eUtNlIcXJIztKq52YiEbdumyIfdDbiw4/edit?usp=sharing)
@@ -23,5 +26,5 @@
 - [Web Design & Development-II](https://drive.google.com/drive/folders/1SeMrnUufoEWUDgO-AMGEOjgVibbMJC6x?usp=sharing)
 - [Basic Electronics](https://docs.google.com/document/d/1qCi6hjI2xQXWtlZS6SUfajJNKmI4sZF15m5FH53zuc8/edit?usp=sharing)
 - [Basic Electricity](https://docs.google.com/document/d/1Xe_tiyrrPuTmzzlYWCh7aZDf6hNOkd6axl5fiAmYJcY/edit?usp=sharing) 
-- [ICT](https://drive.google.com/drive/folders/1baoPKAWiJZ6duFkVrgfZ3auyzBbK6CMA?usp=sharing) 
+
 
