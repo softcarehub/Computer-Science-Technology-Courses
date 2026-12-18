@@ -22,5 +22,6 @@
 - [Web Design & Development 1](https://docs.google.com/document/d/1TOvMKhML94rirypdx_mr9b_U82P_mSoH/edit?usp=sharing&ouid=114298648114072894810&rtpof=true&sd=true)
 - [Web Design & Development-II](https://drive.google.com/drive/folders/1SeMrnUufoEWUDgO-AMGEOjgVibbMJC6x?usp=sharing)
 - [Basic Electronics](https://docs.google.com/document/d/1qCi6hjI2xQXWtlZS6SUfajJNKmI4sZF15m5FH53zuc8/edit?usp=sharing)
-- [Basic Electricity](https://docs.google.com/document/d/1Xe_tiyrrPuTmzzlYWCh7aZDf6hNOkd6axl5fiAmYJcY/edit?usp=sharing)
+- [Basic Electricity](https://docs.google.com/document/d/1Xe_tiyrrPuTmzzlYWCh7aZDf6hNOkd6axl5fiAmYJcY/edit?usp=sharing) 
+- [ICT](https://drive.google.com/drive/folders/1baoPKAWiJZ6duFkVrgfZ3auyzBbK6CMA?usp=sharing) 
 
