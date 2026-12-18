@@ -1,4 +1,4 @@
-# HSE-ICT-Course
+# HSC-ICT-Course
 - [ICT](https://drive.google.com/drive/folders/1baoPKAWiJZ6duFkVrgfZ3auyzBbK6CMA?usp=sharing)
 
 # Computer-Science-Technology-Courses
